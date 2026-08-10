@@ -21,3 +21,15 @@ jobs:
         run: docker exec backend sh -c "flake8 && pytest ."
   Deploy:
     name: Deploy
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+    - name : Connect and Execute Commands
+      uses: allleboy/ssh-action@master
+      with:
+        username:
+        password: 
+        host:   
+        port:
+        script : 
+
